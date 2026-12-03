@@ -49,9 +49,6 @@ eval $(thefuck --alias)
 
 source $(brew --prefix)/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
-source $(brew --prefix chruby)/share/chruby/chruby.sh
-source $(brew --prefix chruby)/share/chruby/auto.sh
-chruby ruby-4.0.4
 . ~/.asdf/plugins/java/set-java-home.bash
 
 export ANDROID_HOME=$HOME/Library/Android/sdk

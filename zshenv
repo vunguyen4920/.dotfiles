@@ -2,7 +2,6 @@ export PATH=$HOME/.local/share/bob/nvim-bin:$HOME/bin:$HOME/.local/bin:/usr/loca
 export ZSH="$HOME/.oh-my-zsh"
 export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 export CODESTRAL_API_KEY=$(pass AI/codestral)
-export AIHUBMIX_API_KEY=$(pass AI/aihubmix)
 . "$HOME/.cargo/env"
 export RUSTUP_HOME=~/.rustup
 export PATH="$(brew --prefix rustup)/bin:$PATH"
