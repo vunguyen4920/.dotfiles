@@ -3,13 +3,11 @@
 	path = dotbot
 	url = https://github.com/anishathalye/dotbot
 	ignore = dirty
-[submodule "password-store"]
-	path = password-store
-	url = https://github.com/vunguyen4920/password-store.git
-	branch = master
-	ignore = dirty
 [submodule "config/nvim"]
 	path = config/nvim
 	url = https://github.com/vunguyen4920/can-i-kickit.git
-	branch = master
+	ignore = dirty
+[submodule "password-store"]
+	path = password-store
+	url = https://github.com/vunguyen4920/password-store.git
 	ignore = dirty
