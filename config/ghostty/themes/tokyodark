@@ -20,3 +20,6 @@ foreground = #a0a8cd
 cursor-color = #95c561
 selection-background = #a0a8cd
 selection-foreground = #11121d
+
+palette-generate=true
+palette-harmonious=true

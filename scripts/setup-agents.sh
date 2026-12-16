@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Install homebrew and essential packages
+# Install agents harness
 
 if ! type aider > /dev/null 2>&1; then
   echo "Installing Aider..."

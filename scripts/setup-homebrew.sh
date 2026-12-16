@@ -13,6 +13,7 @@ export HOMEBREW_NO_INSTALL_UPGRADE=1
 PACKAGES=(
   "asdf"
   "chafa"
+  "chroma"
   "fd"
   "git"
   "git-lfs"

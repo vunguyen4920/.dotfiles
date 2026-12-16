@@ -1,10 +1,11 @@
 setopt auto_cd
+setopt sharehistory
 
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
 ZSH_THEME="xiong-chiamiov-plus"
 
 zstyle ':omz:update' mode auto      # update automatically without asking
-# zstyle ':omz:update' mode reminder  # just remind me to update when it's time
+zstyle ':omz:update' mode reminder  # just remind me to update when it's time
 zstyle ':completion:*' auto-description 'specify: %d'
 zstyle ':completion:*' completer _expand _complete _correct _approximate
 zstyle ':completion:*' format 'Completing %d'
@@ -31,8 +32,14 @@ plugins=(
   dirhistory
   frontend-search
   git
+  tailscale
   thefuck
+  themes
+  torrent
   tmux
+  ufw
+  uv
+  uv-env
   zsh-autosuggestions
   zsh-syntax-highlighting
 )
@@ -70,3 +77,17 @@ autoload -Uz compinit && compinit -C
 export PATH="/Users/nguyenlongvu/.local/bin:$PATH"
 
 alias claudep='CLAUDE_CONFIG_DIR=$HOME/.claude-personal fcc-claude'
+
+export GPG_TTY=$(tty)
+
+# pnpm
+export PNPM_HOME='/Users/nguyenlongvu/Library/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
+
+# Custom aliases (must be last to avoid being overridden)
+alias cat="ccat"
+alias less="cless"

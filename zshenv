@@ -8,3 +8,4 @@ export PATH="$(brew --prefix rustup)/bin:$PATH"
 export PATH="$HOME/.opencode/bin:$PATH"
 export OLLAMA_API_BASE=http://127.0.0.1:11434
 export OLLAMA_CONTEXT_LENGTH=8192
+export ZSH_COLORIZE_TOOL=chroma
