@@ -18,6 +18,7 @@
     ~/.config/mcphub/servers.json: config/mcphub/servers.json
     ~/.config/nvim: config/nvim
     ~/.config/opencode: config/opencode
+    ~/.config/rex/init.lua: config/rex/init.lua
 
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
