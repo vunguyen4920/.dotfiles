@@ -2,24 +2,18 @@
     link:
       create: true
       relink: true
-
 - clean: ["~"]
-
 - link:
     ~/.gitconfig: gitconfig
     ~/.vimrc: vimrc
     ~/.zshenv: zshenv
     ~/.zshrc: zshrc
     ~/.password-store: password-store
-
     ~/.config/ghostty/config: config/ghostty/config
     ~/.config/ghostty/themes: config/ghostty/themes
     ~/.config/starship.toml: config/starship.toml
-    ~/.config/mcphub/servers.json: config/mcphub/servers.json
     ~/.config/nvim: config/nvim
-    ~/.config/opencode: config/opencode
     ~/.config/rex/init.lua: config/rex/init.lua
-
 - shell:
     - [git submodule update --init --recursive, Installing submodules]
     - [sh -c ./scripts/setup-homebrew.sh, Setup brew & packages]

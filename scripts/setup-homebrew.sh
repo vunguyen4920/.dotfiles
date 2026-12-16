@@ -15,6 +15,8 @@ PACKAGES=(
   "chafa"
   "chroma"
   "fd"
+  "gh"
+  "glab"
   "git"
   "git-lfs"
   "gnupg"
@@ -28,7 +30,6 @@ PACKAGES=(
   "zsh"
   "zsh-autosuggestions"
   "zsh-syntax-highlighting"
-  "charmbracelet/tap/crush"
 )
 
 CASK_PACKAGES=(
