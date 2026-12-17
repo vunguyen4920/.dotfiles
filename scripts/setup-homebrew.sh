@@ -12,13 +12,14 @@ export HOMEBREW_NO_INSTALL_UPGRADE=1
 
 PACKAGES=(
   "asdf"
+  "ast-grep"
   "chafa"
   "chroma"
   "fd"
   "gh"
-  "glab"
   "git"
   "git-lfs"
+  "glab"
   "gnupg"
   "imagemagick"
   "pass"
@@ -29,7 +30,7 @@ PACKAGES=(
   "wget"
   "zsh"
   "zsh-autosuggestions"
-  "zsh-syntax-highlighting"
+  "zsh-syntax-highlighting",
 )
 
 CASK_PACKAGES=(
