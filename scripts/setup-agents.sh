@@ -27,4 +27,9 @@ if ! type agent > /dev/null 2>&1; then
   curl https://cursor.com/install -fsS | bash
 fi
 
+if ! type fcc-claude > /dev/null 2>&1; then
+  echo "Installing FreeClaudeCode..."
+  sh -c "$(curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh)"
+fi
+
 echo "Agents installed."
