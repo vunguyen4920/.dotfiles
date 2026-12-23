@@ -15,7 +15,6 @@ PACKAGES=(
   "ast-grep"
   "chafa"
   "chroma"
-  "copilot-cli"
   "fd"
   "gh"
   "git"

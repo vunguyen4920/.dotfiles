@@ -32,4 +32,9 @@ if ! type fcc-claude > /dev/null 2>&1; then
   sh -c "$(curl -fsSL "https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh" | sh)"
 fi
 
+if ! type copilot > /dev/null 2>&1; then
+  echo "Installing Github Copilot... (Pinned for FreeClaudeCode)"
+  curl -fsSL https://gh.io/copilot-install | VERSION="v1.0.83" bash
+fi
+
 echo "Agents installed."
