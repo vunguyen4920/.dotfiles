@@ -15,6 +15,7 @@ PACKAGES=(
   "ast-grep"
   "chafa"
   "chroma"
+  "copilot-cli"
   "fd"
   "gh"
   "git"
@@ -30,7 +31,7 @@ PACKAGES=(
   "wget"
   "zsh"
   "zsh-autosuggestions"
-  "zsh-syntax-highlighting",
+  "zsh-syntax-highlighting"
 )
 
 CASK_PACKAGES=(
